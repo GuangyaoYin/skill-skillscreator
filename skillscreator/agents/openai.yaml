@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkillsCreator"
+  short_description: "Turn workflows and examples into reusable Codex skills."
+  default_prompt: "Use $skillscreator to study this workflow and generate a validated Codex skill, with GitHub-ready files if appropriate."
